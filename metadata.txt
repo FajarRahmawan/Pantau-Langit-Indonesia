@@ -1,0 +1,17 @@
+[general]
+name=Pantau Langit Indonesia
+qgisMinimumVersion=3.28
+description=Download data kualitas udara (CAMS), hotspot kebakaran (NASA FIRMS), cuaca (NOAA GFS) dan citra satelit (NASA GIBS) untuk wilayah Indonesia
+about=Plugin untuk mengunduh dan menampilkan data pemantauan langit Indonesia:\n\n* Copernicus CAMS - aerosol, PM2.5/PM10, CO, CO2, NO2, SO2, O3, CH4, HCHO, UV, FRP \n* NASA FIRMS - titik panas kebakaran VIIRS/MODIS \n* NOAA GFS - angin, curah hujan, suhu, tekanan, kelembapan, gelombang (termasuk data histori dari arsip NOAA) \n* NASA GIBS - citra satelit Himawari, MODIS, Suomi NPP/NOAA-20 \n\nHasil unduhan otomatis dimuat sebagai layer QGIS dengan symbology baku. Tersedia analisis ISPU sesuai Permen LHK 14/2020 dengan statistik per wilayah administrasi. Tombol Cancel dapat menghentikan unduhan/analisis yang berjalan.\n\nMembutuhkan API KEY untuk menjalankan aplikasi ini.
+version=1.1.7
+author=FajarRahmawan
+email=fajarrahmawan@petaalam.my.id
+tracker=https://github.com/FajarRahmawan/Pantau-Langit-Indonesia/issues
+repository=https://github.com/FajarRahmawan/Pantau-Langit-Indonesia/tree/main
+homepage=https://www.petaalam.my.id
+category=Web
+icon=icon.png
+experimental=False
+deprecated=False
+hasProcessingProvider=yes
+tags=Air Quality,Fire,Weather,CAMS,FIRMS,GFS,Himawari,MODIS,VIIRS,SUOMI
